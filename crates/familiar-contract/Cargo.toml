@@ -16,7 +16,7 @@ publish = false
 # value on parse either way.
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["arbitrary_precision"] }
-jsonschema = { version = "0.58", default-features = false, features = ["arbitrary-precision"] }
+jsonschema = { version = "0.65", default-features = false, features = ["arbitrary-precision"] }
 ring = "0.17"
 ryu-js = "0.2"
 

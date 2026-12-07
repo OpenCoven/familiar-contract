@@ -9,6 +9,17 @@ This project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Security
+
+- **Rust verifier dependencies** — `crates/familiar-contract` now requires
+  `jsonschema` 0.65, and the lockfile moves `serde_json` from 1.0.151 to
+  1.0.157. `serde_json` before 1.0.157 has two advisories, RUSTSEC-2026-0649
+  and RUSTSEC-2026-0650, and no earlier `jsonschema` release builds against
+  the fixed version with `arbitrary-precision` on. Verdicts and error codes
+  are unchanged on all 91 vectors, and `arbitrary_precision` stays on. A
+  consumer that pins this crate by commit picks the change up by moving its
+  pin.
+
 ### Added
 
 - **Genesis lineage error code and vectors** — A malformed genesis lineage
