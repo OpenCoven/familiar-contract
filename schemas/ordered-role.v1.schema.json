@@ -1,0 +1,144 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/OpenCoven/familiar-contract/schemas/ordered-role.v1.schema.json",
+  "title": "Ordered ROLE.md (opencoven.familiar_orders.v1)",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://github.com/OpenCoven/familiar-contract/schemas/role.schema.json"
+    }
+  ],
+  "required": [
+    "order",
+    "order_role"
+  ],
+  "oneOf": [
+    {
+      "properties": {
+        "order": {
+          "const": "supreme"
+        },
+        "order_role": {
+          "enum": [
+            "orchestrator",
+            "architect"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "order": {
+          "const": "builder"
+        },
+        "order_role": {
+          "enum": [
+            "implementer",
+            "debugger",
+            "build_reviewer",
+            "operator"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "order": {
+          "const": "weaver"
+        },
+        "order_role": {
+          "enum": [
+            "researcher",
+            "librarian",
+            "synthesizer"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "order": {
+          "const": "examiner"
+        },
+        "order_role": {
+          "enum": [
+            "analyst",
+            "verifier",
+            "critic"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "order": {
+          "const": "muse"
+        },
+        "order_role": {
+          "enum": [
+            "art_director",
+            "designer",
+            "producer"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "order": {
+          "const": "sentinel"
+        },
+        "order_role": {
+          "enum": [
+            "watcher",
+            "auditor",
+            "gatekeeper"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "order": {
+          "const": "strategist"
+        },
+        "order_role": {
+          "enum": [
+            "navigator",
+            "planner",
+            "coordinator"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "order": {
+          "const": "herald"
+        },
+        "order_role": {
+          "enum": [
+            "writer",
+            "voice",
+            "liaison",
+            "teacher"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "order": {
+          "const": "keeper"
+        },
+        "order_role": {
+          "enum": [
+            "archivist",
+            "retrospector",
+            "chronicler"
+          ]
+        }
+      }
+    }
+  ]
+}

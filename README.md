@@ -152,3 +152,11 @@ The Ward Specification — the enforcement mechanism that makes familiar-contrac
 MIT. Build on this. Extend it. The spec's value grows with adoption.
 
 If you implement familiar-contract compliance in a runtime or toolchain, open an issue — we want to know about it.
+
+### Ordered roles v1
+
+For signed familiar placement, validate role frontmatter with [ordered-role.v1](schemas/ordered-role.v1.schema.json) after registering [the base schema](schemas/role.schema.json) by its schema ID. Both `order` and `order_role` are required and must match one branch of the closed `opencoven.familiar_orders.v1` vocabulary. Existing readers and unordered roles retain the original schema.
+
+The pair classifies a role. Several scoped roles may share a pair. The submitting authority must separately bind the exact selected role and active identity, check roster membership and enforce worker eligibility. Both Supreme roles are valid vocabulary entries and ineligible for worker assignment. Classification grants no authority.
+
+Run `node tests/conformance/orders.js /path/to/orders.toml` to check the exact registry SHA-256, schema, version and ordered projection of Order and role keys. The normal conformance suite runs offline without an installed registry.

@@ -17,6 +17,8 @@ VALIDATOR="$ROOT_DIR/validators/validate.js"
 OUTPUT_FILE=$(mktemp "${TMPDIR:-/tmp}/familiar-contract-conformance.XXXXXX") || exit 1
 trap 'rm -f "$OUTPUT_FILE"' EXIT HUP INT TERM
 
+node "$SUITE_DIR/orders.js" || exit 1
+
 positive_total=0
 positive_passed=0
 negative_total=0
